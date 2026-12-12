@@ -1,44 +1,46 @@
 # Discord Orbs Quest Script
 
-A JavaScript script intended for Discord Quests on Windows.
+A JavaScript console script for Discord Quests and Orbs.
 
 ## Requirements
 
 - Windows 10 or Windows 11
 - Discord Desktop application
 - Discord account
-- Available Discord Quest
-- JavaScript script
+- An available Discord Quest
+- Discord Quest JavaScript script
 
-## Usage
+## How to Use
 
-1. Open Discord.
+1. Open the Discord Desktop application.
 2. Navigate to the Quests section.
-3. Select an available quest.
-4. Read the script's documentation and inspect its source code.
-5. Follow the script's specific execution instructions.
-6. Check your quest progress.
-7. Claim your reward once the quest is completed.
+3. Accept an available quest.
+4. Open the Discord Developer Console using `Ctrl + Shift + I`, if available.
+5. Select the Console tab.
+6. Review the JavaScript source code before executing it.
+7. Follow the script's execution instructions.
+8. Check your quest progress.
+9. Claim your reward once the quest is completed.
 
-## Troubleshooting
-
-- Make sure Discord is updated.
-- Check whether the quest is still available.
-- Restart Discord if necessary.
-- Check whether the script supports your Discord version.
-
-## Warning
+## Important Notes
 
 - Never share your Discord token.
-- Never execute untrusted JavaScript.
+- Never execute suspicious or untrusted scripts.
+- The script may stop working after Discord updates.
 - Quest automation may violate Discord's Terms of Service.
-- Using third-party scripts may result in account restrictions.
 
 ## Disclaimer
 
-This project is not affiliated with Discord.
-Use at your own risk.
+This project is provided for educational purposes only.
+
+Use this script entirely at your own risk. If your Discord account gets banned, suspended, restricted, or terminated, I am not responsible.
+
+I am not responsible for any account loss, data loss, or other consequences resulting from the use of this script.
+
+By using this script, you accept full responsibility for your actions.
 
 ## Author
 
-Maintained by Tatsumi.
+Made by Tatsumi.
+
+Not affiliated with or endorsed by Discord.
